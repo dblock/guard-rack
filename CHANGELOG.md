@@ -1,5 +1,7 @@
 ### 2.3.1 (Next)
 
+* [#37](https://github.com/dblock/guard-rack/pull/37): Pin GitHub Actions to commit SHAs, and have Dependabot update ruby-gem-release and its release workflow in one pull request - [@dblock](https://github.com/dblock).
+* [#37](https://github.com/dblock/guard-rack/pull/37): Upgrade ruby-gem-release to 0.12.0 - [@dblock](https://github.com/dblock).
 * Your contribution here.
 
 ### 2.3.0 (2026/11/25)

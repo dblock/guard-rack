@@ -4,6 +4,7 @@ config
 cristianbica
 daemonize
 dblock
+Dependabot
 Doubrovkine
 env
 ffi
@@ -33,6 +34,7 @@ ru
 rubocop
 rubycut
 RubyGems
+SHAs
 spawner
 sublicense
 taskkill
